@@ -99,24 +99,34 @@ document.addEventListener('DOMContentLoaded', () => {
     observerReducerheroSectionOpacity.observe(heroSectionViewPlaceholder);
 
     // To create info card using template element.
-    function createInfoCard(index, subtitle, title, description, image) {
+    function createInfoCard(index, data) {
         const template = $('.info-card-template');
         const clone = template.content.cloneNode(true);
 
         const clone$ = (selector) => clone.querySelector(selector);
 
         clone$('.info-serial-no').innerText = String(index).padStart(2, '0');
-        clone$('.subtitle .subtitle-text').innerText = subtitle;
-        clone$('.title').innerText = title;
-        clone$('.description').innerText = description;
-        clone$('.info-image').src = image;
-        clone$('.info-card').id = `info-card-${index}`;
+        clone$('.subtitle .subtitle-text').innerText = data.subtitle;
+        clone$('.title').innerText = data.title;
+        clone$('.description').innerText = data.description;
+        clone$('.info-image').src = data.image;
+        const card = clone$('.info-card');
+        card.id = `info-card-${index}`;
 
         if (index % 2 === 0) {
-            clone$('.info-card').classList.add('info-card-flex-row-reverse');
+            card.classList.add('info-card-flex-row-reverse');
             clone$('.info-serial-no').classList.add('info-serial-no-even');
             clone$('.half-box-text').classList.add('half-box-text-even');
             clone$('.half-box-image').classList.add('half-box-image-even');
+        }
+
+        if (data.href) {
+            const link = document.createElement('a');
+            link.className = 'info-card-link';
+            link.href = data.href;
+            link.setAttribute('aria-label', `Đọc thêm: ${data.title}`);
+            card.before(link);
+            link.appendChild(card);
         }
 
         return clone;
@@ -139,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const data = collectionCardData[i];
             await loadImage(data.image); // for synchronous exection
             containerInfoCards.appendChild(
-                createInfoCard(i + 1, data.subtitle, data.title, data.description, data.image)
+                createInfoCard(i + 1, data)
             );
         };
         // -------------------------

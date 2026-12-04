@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phân loại cảm xúc phản hồi sinh viên | Pypass</title>
+    <meta name="description"
+        content="Dự án phân loại cảm xúc phản hồi sinh viên bằng TF-IDF và các mô hình học máy.">
+    <link rel="stylesheet" href="./css/about.css">
+    <link rel="stylesheet" href="./css/project-detail.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@100..800&family=Roboto:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <a href="./index.html" class="brand" aria-label="Pypass - Trang chủ">Pypass</a>
+            <nav class="main-nav" aria-label="Điều hướng chính">
+                <a href="./index.html">Trang chủ</a>
+                <a href="./about.html">Giới thiệu</a>
+            </nav>
+        </header>
+
+        <main>
+            <header class="project-header">
+                <p class="eyebrow">CO5177 · DỰ ÁN PHÂN TÍCH DỮ LIỆU</p>
+                <h1>Phân loại cảm xúc phản hồi sinh viên bằng học máy</h1>
+                <div class="project-tags" aria-label="Loại dự án">
+                    <span class="tag">Dữ liệu văn bản</span>
+                    <span class="tag">Phân loại 3 lớp</span>
+                    <span class="tag">TF-IDF · Học máy</span>
+                </div>
+            </header>
+
+            <section class="project-section" aria-labelledby="team-heading">
+                <div class="section-heading">
+                    <p class="eyebrow">Nhóm thực hiện</p>
+                    <h2 id="team-heading">Nhóm và thành viên</h2>
+                </div>
+                <div class="group-box">
+                    <div class="group-row">
+                        <span class="label">Tên nhóm</span>
+                        <strong>Pypass</strong>
+                    </div>
+                    <div class="member-list">
+                        <h3>Danh sách thành viên</h3>
+                        <div class="member-item">
+                            <div>
+                                <strong>Họ tên</strong>
+                                <p>Lê Trí Quyền</p>
+                            </div>
+                            <div>
+                                <strong>MSSV</strong>
+                                <p>2470740</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-section" aria-labelledby="dataset-heading">
+                <div class="section-heading">
+                    <p class="eyebrow">Bài toán và dữ liệu</p>
+                    <h2 id="dataset-heading">Nhận diện sắc thái phản hồi</h2>
+                </div>
+                <p class="project-description">
+                    Dự án xây dựng mô hình học máy để phân loại nội dung phản hồi của sinh viên
+                    theo ba sắc thái: tiêu cực, trung tính và tích cực. Văn bản được chuyển thành
+                    đặc trưng số bằng TF-IDF (kết hợp unigram và bigram), sau đó dùng các mô hình
+                    phân loại để huấn luyện, so sánh và đánh giá. Hồi quy Logistic đạt Macro-F1
+                    0,8066 trên tập kiểm thử.
+                </p>
+                <div class="info-grid dataset-grid">
+                    <div class="info-item">
+                        <span class="label">Bộ dữ liệu</span>
+                        <strong>Synthetic Vietnamese Students Feedback Corpus</strong>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Quy mô</span>
+                        <strong>10.180 mẫu, 3 cột</strong>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Nhãn cảm xúc</span>
+                        <strong>Tiêu cực, trung tính và tích cực</strong>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Chủ đề phản hồi</span>
+                        <strong>Cơ sở vật chất, giảng viên, chương trình học và chủ đề khác</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-section" aria-labelledby="resources-heading">
+                <div class="section-heading">
+                    <p class="eyebrow">Tài liệu dự án</p>
+                    <h2 id="resources-heading">Notebook, báo cáo và thuyết trình</h2>
+                </div>
+                <div class="info-grid resource-grid">
+                    <div class="info-item">
+                        <span class="label">Notebook</span>
+                        <strong>Google Colab</strong>
+                        <p>Xem và chạy mã nguồn dự án trên Google Colab.</p>
+                        <a href="https://colab.research.google.com/drive/1YN7nma-rLJARJiIxppF56WnFakkj00tA?usp=sharing"
+                            target="_blank" rel="noopener noreferrer">Mở notebook</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Báo cáo PDF</span>
+                        <strong>Báo cáo tổng quan nghiên cứu</strong>
+                        <p>Đọc hoặc tải báo cáo chi tiết của dự án.</p>
+                        <a href="./text/CO5177_Text.pdf" target="_blank" rel="noopener noreferrer">Mở báo cáo PDF</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Video</span>
+                        <strong>Thuyết trình dự án</strong>
+                        <p>Xem video trình bày trên YouTube.</p>
+                        <a href="https://youtu.be/Aeoy4icx41M" target="_blank" rel="noopener noreferrer">Xem trên YouTube</a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="project-back">
+                <a class="secondary-btn" href="./index.html">Quay lại trang chủ</a>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

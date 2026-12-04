@@ -1,0 +1,73 @@
+.project-header {
+    max-width: 1000px;
+    padding: 64px 0 24px;
+}
+
+.project-header h1 {
+    margin: 0;
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    line-height: 1;
+    letter-spacing: -0.06em;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.project-section {
+    padding-top: 58px;
+}
+
+.project-description {
+    max-width: 900px;
+    margin: 0 0 26px;
+    color: var(--muted);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.project-description code {
+    color: var(--accent-2);
+}
+
+.dataset-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.resource-grid .info-item {
+    min-height: 205px;
+}
+
+.resource-grid .info-item p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.resource-grid .info-item a {
+    margin-top: auto;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.resource-grid .info-item a:hover {
+    text-decoration: underline;
+}
+
+.project-back {
+    padding-top: 58px;
+}
+
+@media (max-width: 780px) {
+    .project-header {
+        padding-top: 36px;
+    }
+
+    .dataset-grid {
+        grid-template-columns: 1fr;
+    }
+}

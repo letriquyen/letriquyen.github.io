@@ -82,7 +82,7 @@ body {
     font-size: var(--normalFontSize);
     font-weight: 700;
     font-family: var(--formalFont1);
-    height: calc(100% / 4);
+    height: calc(100% / 3);
     cursor: pointer;
     transition: all 150ms linear;
 }
@@ -108,7 +108,7 @@ body {
 }
 
 .section-indicator {
-    height: calc(100% / 4);
+    height: calc(100% / 3);
     background-color: white;
     transition: transform 300ms linear;
 }
@@ -235,8 +235,7 @@ nav {
     list-style: none;
 }
 
-.nav-items a,
-.footer-navlinks ul a {
+.nav-items a {
     font-size: var(--normalFontSize);
     line-height: var(--normalLineHight);
     font-family: var(--formalFont1);
@@ -250,7 +249,6 @@ nav {
 }
 
 .nav-items a:hover,
-.footer-navlinks ul a:hover,
 .userAccount a:hover {
     color: var(--secondary) !important;
 }
@@ -375,6 +373,17 @@ main {
     position: relative;
 }
 
+.info-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.info-card-link:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 6px;
+}
+
 .info-card .info-serial-no {
     font-family: "Anek Telugu", sans-serif;
     font-weight: 600;
@@ -476,8 +485,8 @@ footer {
     margin-right: auto;
     max-width: 1462px;
     display: flex;
-    padding-top: 200px;
-    padding-bottom: 120px;
+    padding-top: 80px;
+    padding-bottom: 48px;
     padding-right: 16px;
     padding-left: 16px;
     justify-content: space-between;
@@ -501,27 +510,6 @@ footer .copyright {
     max-width: auto;
     text-wrap: nowrap;
     color: #A2A8AA;
-}
-
-.footer-navlinks {
-    display: flex;
-    gap: 212px;
-}
-
-.footer-navlinks .footer-navlinks-header {
-    font-weight: 600;
-    color: var(--secondary);
-    font-size: 24px;
-    line-height: var(--normalLineHight);
-    font-family: var(--formalFont1);
-}
-
-.footer-navlinks ul {
-    padding-top: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    list-style: none;
 }
 
 /* Footer styles - End */
@@ -669,24 +657,18 @@ footer .copyright {
         padding-right: 50px;
     }
 
-    .footer-navlinks {
-        gap: 80px;
-    }
-
     .footer-info-about-us {
         gap: 20px;
         display: flex;
         flex-direction: column;
     }
 
-    .footer-info-about-us p,
-    .footer-navlinks ul a,
-    .footer-navlinks .footer-navlinks-header {
+    .footer-info-about-us p {
         font-weight: 900;
     }
 
     footer {
-        padding-top: 100px;
+        padding-top: 64px;
         padding-bottom: 32px;
     }
 
@@ -748,11 +730,6 @@ footer .copyright {
     /* .layer-background-color {
         height: 314vw;
     } */
-
-    footer {
-        flex-direction: column-reverse;
-        gap: 90px;
-    }
 
     footer .copyright {
         font-weight: 700;
@@ -893,7 +870,7 @@ footer .copyright {
     }
 
     footer {
-        padding-top: 100px;
+        padding-top: 48px;
         padding-bottom: 16px;
         padding-right: 16px;
         padding-left: 16px;
@@ -901,10 +878,6 @@ footer .copyright {
 
     .footer-info {
         gap: 16px;
-    }
-
-    .footer-navlinks {
-        flex-direction: column;
     }
 
     footer .copyright {
